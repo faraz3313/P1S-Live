@@ -21,7 +21,8 @@ Unofficial project, not affiliated with or endorsed by Bambu Lab.
 - A USB cable that carries data
 - A 2.4 GHz Wi-Fi network that the printer is also on
 - The printer's IP address, serial number and LAN access code
-- Optional: the printed case from MakerWorld
+- Optional: the printed case from MakerWorld below
+https://makerworld.com/en/models/3969577-p1s-live-touch-status-screen-case-for-esp32#profileId-4629706
 
 ## Program the board
 
